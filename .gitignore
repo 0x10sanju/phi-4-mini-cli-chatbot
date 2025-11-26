@@ -1,0 +1,2 @@
+hf-models/*
+!hf-models/example.safetensors
